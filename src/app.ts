@@ -5,7 +5,6 @@ import express from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";
 import connectToDB from "./config/db.js";
-import authRouter from "./routes/auth.routes.js";
 import meRouter from "./routes/me.routes.js";
 import { isAuthenticatedMiddlewares } from "./middlewares/Auth.middleware.js";
 import paymentRouter from "./routes/payment.route.js";
