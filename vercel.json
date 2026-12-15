@@ -14,5 +14,12 @@
       "src": "/(.*)",
       "dest": "dist/app.js"
     }
+  ],
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/api"
+    }
   ]
 }
