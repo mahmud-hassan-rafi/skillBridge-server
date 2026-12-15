@@ -43,5 +43,6 @@
     "@types/streamifier": "^0.1.2",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
-  }
+  },
+  "packageManager": "pnpm@10.34.9"
 }
