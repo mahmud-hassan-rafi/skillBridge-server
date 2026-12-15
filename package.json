@@ -2,19 +2,20 @@
   "name": "skillbridge-server",
   "version": "1.0.0",
   "description": "",
-  "main": "src/app.js",
+  "main": "dist/app.js",
   "type": "module",
   "scripts": {
-    "server": "nodemon --inspect src/server.js",
-    "start": "node src/app.js",
-    "build": "node src/app.js",
-    "vercel-build": "node src/app.js"
+    "server": "node --env-file=.env --import tsx --watch --inspect src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc",
+    "vercel-build": "tsc"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "bcrypt": "^6.0.0",
+    "better-auth": "^1.7.30",
     "cloudinary": "^2.8.0",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
@@ -31,6 +32,16 @@
     "svix": "^1.42.0"
   },
   "devDependencies": {
-    "nodemon": "^3.1.11"
+    "@types/bcrypt": "^6.0.0",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^26.6.11",
+    "@types/nodemailer": "^8.0.2",
+    "@types/streamifier": "^0.1.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
   }
 }
